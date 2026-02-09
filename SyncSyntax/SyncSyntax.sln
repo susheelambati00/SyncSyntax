@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SyncSyntax", "SyncySntax\SyncSyntax.csproj", "{6FFBF52F-6DBB-4E25-B5A3-33FEA542A762}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6FFBF52F-6DBB-4E25-B5A3-33FEA542A762}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FFBF52F-6DBB-4E25-B5A3-33FEA542A762}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FFBF52F-6DBB-4E25-B5A3-33FEA542A762}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FFBF52F-6DBB-4E25-B5A3-33FEA542A762}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4168837C-7E74-4EFB-A9DD-2E7E934C71CA}
+	EndGlobalSection
+EndGlobal
